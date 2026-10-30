@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade6-science-train-2026",
+  "name": "六年级新闻与科学读本：把实验室装进火车，下一站，科学！",
+  "description": "以2026台湾科普环岛列车的官方预告为新闻引子，跟随Lin和Ben想象黏土浮船、同高模型塔与太阳系模型之旅，练习观察、比较、重建复查，并迁移一般过去时、will计划表达和意群朗读。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-6",
+      "grade": 6,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "11-12",
+        "teachingGoal": "读懂官方科普列车计划与原创想象体验的区别；用过去时复述观察和尝试，用same/different比较条件，用will表达计划，并在意群朗读中提出下一步探索问题。"
+      },
+      "tags": [
+        "独立读本",
+        "科普列车",
+        "新闻与科学",
+        "动手实验",
+        "观察与复查",
+        "一般过去时",
+        "will计划表达"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 Next Stop, Science!",
+          "data": "assets/readalong/science-train.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}

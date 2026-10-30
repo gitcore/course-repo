@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade6-switch-sports-resort-2026",
+  "name": "六年级游戏与科技读本：任天堂运动会，手柄知道我的动作？",
+  "description": "从 Nintendo Switch Sports Resort 的官方宣传片出发，跟随 Lin 认识体感操作、手柄传感器与画面反馈，比较鼠标操作和挥动手柄，区分游戏动作与真实运动。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-6",
+      "grade": 6,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "11-12",
+        "teachingGoal": "通过游戏宣传片主题，用六年级英语叙述观看和模仿经历，理解动作、传感器信息与画面反馈的一般联系，练习过去时、比较表达和意群朗读。"
+      },
+      "tags": [
+        "独立读本",
+        "Nintendo Switch Sports Resort",
+        "Nintendo Switch 2",
+        "体感操作",
+        "传感器",
+        "游戏与科技",
+        "一般过去时",
+        "比较表达",
+        "意群朗读"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 How Does the Controller Know?",
+          "data": "assets/readalong/switch-sports-resort.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}

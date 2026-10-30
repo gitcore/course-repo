@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade6-xiaomi-aero-2026",
+  "name": "六年级科技读本：风，能把赛车按在地上吗？",
+  "description": "以小米 Vision GT 概念赛车和气流示意认识空气阻力与下压力，理解直道效率、弯道抓地力及气动设计的取舍。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-6",
+      "grade": 6,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "11-12",
+        "teachingGoal": "用一般现在时和 can 解释空气的作用，区分低阻力与下压力，理解小米 Vision GT 概念设计中的气流通道与设计平衡。"
+      },
+      "tags": [
+        "独立读本",
+        "六年级",
+        "科技",
+        "空气动力学",
+        "小米 Vision GT",
+        "低阻力",
+        "下压力"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 Can Air Push a Car Down?",
+          "data": "assets/readalong/xiaomi-aero.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}

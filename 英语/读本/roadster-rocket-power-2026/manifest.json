@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade6-roadster-rocket-power-2026",
+  "name": "六年级科技读本：汽车也能用火箭推力？",
+  "description": "从全新 Tesla Roadster 的新闻出发，跟随 Lin 与李老师用教学模型理解冷气喷流的反向推力，以及传感器、计算机和阀门形成的反馈控制，认识储气有限与精细控制的重要性。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-6",
+      "grade": 6,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "11-12",
+        "teachingGoal": "用六年级英语说明气体喷出与推力的相反方向，按测量、比较、调整、再测量描述反馈控制，区分新闻背景和简化教学模型，并迁移过去时、一般现在时与意群朗读。"
+      },
+      "tags": [
+        "独立读本",
+        "科技阅读",
+        "Tesla Roadster",
+        "冷气推进",
+        "反作用力",
+        "反馈控制",
+        "一般过去时",
+        "科技与生活"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 A Car with Rocket Power?",
+          "data": "assets/readalong/roadster-rocket-power.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}

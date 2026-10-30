@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade6-hoverair-aqua-2026",
+  "name": "六年级科技与生活读本：这架无人机，掉进海里也不怕？",
+  "description": "从 HOVERAir AQUA 入选年度发明榜出发，跟随 Lin 和爸爸认识水上无人机的漂浮、防水、翻正、水面起飞与跟拍，分清不同能力及其使用条件。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-6",
+      "grade": 6,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "11-12",
+        "teachingGoal": "读懂水上无人机落水、漂浮、翻正、起飞和跟拍的故事，区分漂浮与防水，用一般过去时复述动作顺序，用一般现在时解释作用与条件。"
+      },
+      "tags": [
+        "独立读本",
+        "六年级",
+        "科技与生活",
+        "HOVERAir AQUA",
+        "水上无人机",
+        "漂浮与防水",
+        "动作顺序"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 Not Afraid of a Splash!",
+          "data": "assets/readalong/hoverair-aqua.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade6-roadster-cold-gas-2026",
+  "name": "六年级科技读本：Roadster 飞起来了！",
+  "description": "跟随 Tesla 全新 Roadster 实车演示经历离地、空中转身与平稳落地，理解冷气向下喷射产生的向上推力，以及火箭式姿态控制如何帮助车轮朝下并配合减缓下落。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-6",
+      "grade": 6,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "11-12",
+        "teachingGoal": "用六年级英语按顺序复述 Roadster 的飞起与落地，说明喷气和推力的相反方向，理解姿态与下落速度是平稳接地的两个目标，并用测量、比较、调整、再检查解释控制程序的基本思路。"
+      },
+      "tags": [
+        "独立读本",
+        "新闻科普",
+        "Tesla Roadster",
+        "冷气推进",
+        "姿态控制",
+        "平稳落地",
+        "一般过去时",
+        "科技与生活"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 Roadster Takes Flight",
+          "data": "assets/readalong/roadster-cold-gas.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}

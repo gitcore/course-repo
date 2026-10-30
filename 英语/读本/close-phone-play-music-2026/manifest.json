@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade6-close-phone-play-music-2026",
+  "name": "六年级科技与设计读本：iPhone Duo 一折，App 还能这样玩？",
+  "description": "从 iPhone Duo 新开售出发，体验 Deck-Man 合上播放、Toastie 虚拟烤三明治与 Fold Accordion 开合演奏，认识折叠动作怎样成为 App 的趣味操作。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-6",
+      "grade": 6,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "11-12",
+        "teachingGoal": "读懂三款 App 中展开、装带、合上、按键等操作与结果；区分真实设备和虚拟物件，用 can 和动词顺序说明折叠交互，练习按意群朗读。"
+      },
+      "tags": [
+        "独立读本",
+        "六年级",
+        "科技与设计",
+        "iPhone Duo",
+        "折叠交互",
+        "Deck-Man",
+        "Toastie",
+        "Fold Accordion",
+        "应用设计"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 iPhone Duo: Fold Into Fun!",
+          "data": "assets/readalong/close-phone-play-music.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}

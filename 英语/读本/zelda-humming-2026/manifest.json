@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade6-zelda-humming-2026",
+  "name": "六年级游戏与科学读本：我哼一句，塞尔达里的林克就能回应？",
+  "description": "从任天堂公布的哼唱旋律功能出发，认识麦克风、声音高低和旋律，理解林克回应的是游戏中已经学会的旋律。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-6",
+      "grade": 6,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "11-12",
+        "teachingGoal": "读懂已公布的旋律交互功能，用一般现在时和 can 解释声音输入，区分声音高低、响度与旋律，并练习按意群朗读。"
+      },
+      "tags": [
+        "独立读本",
+        "六年级",
+        "游戏与科学",
+        "塞尔达传说",
+        "时之笛",
+        "Nintendo Switch 2",
+        "声音",
+        "旋律"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 Hum a Tune, Link!",
+          "data": "assets/readalong/zelda-humming.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}

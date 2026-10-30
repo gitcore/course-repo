@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>我说“下雪”，眼前的世界就变了？ · I Type “Snow,” and the World Changes? · 插画有声读本</title>
+<style>
+:root{--ink:#263f45;--muted:#687674;--paper:#fffcf5;--coral:#b94730;--line:#e2ded3;--green:#315c50;--gold:#f3cf78}
+#next{height:32px;min-height:0;padding:4px 14px;border:1px solid var(--green);border-radius:999px;background:var(--green);color:#fff;font-weight:700}#next:hover:not(:disabled){filter:brightness(.9)}#next:disabled{opacity:.4}@media(max-width:700px){#next{height:28px}}
+*{box-sizing:border-box}body{margin:0;background:#f1eee5;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}button,select{font:inherit}button,select,a{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:default;opacity:.4}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #1e7892;outline-offset:4px}button{color:inherit}header{max-width:1300px;margin:auto;padding:24px 36px 17px;display:flex;justify-content:space-between;gap:20px;align-items:center}.brand{font-size:12px;letter-spacing:2.5px;font-weight:700}.brand b{color:var(--coral);font-size:21px;vertical-align:middle;margin-right:10px}.edition{font-size:12px;color:var(--muted)}main{max-width:1300px;padding:0 36px 26px;margin:auto}.topline{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:15px 0 23px}.topline h1{font-family:Georgia,serif;font-size:clamp(35px,4.2vw,60px);font-weight:400;letter-spacing:-1.8px;margin:0 0 7px}.topline p{margin:0;color:var(--muted);font-size:14px}.chapter-switch{display:flex;gap:6px;flex-wrap:wrap}.chapter-switch button{border:1px solid var(--line);background:transparent;border-radius:30px;padding:10px 17px;font-size:13px}.chapter-switch button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}.book{display:grid;grid-template-columns:1fr 1fr;background:var(--paper);border-radius:12px;overflow:hidden;box-shadow:0 12px 36px #33483c16,0 1px 2px #33483c18;min-height:600px}.visual-page{display:flex;flex-direction:column;background:#e8e0ca;position:relative}.art{width:100%;aspect-ratio:1;position:relative;overflow:hidden}.art img{position:absolute;width:400%;height:200%;max-width:none;left:0;top:0;object-fit:fill}.art-caption{padding:23px 28px;display:flex;align-items:center;gap:14px;background:#efe8d9;flex:1}.art-caption .scene{font:italic 38px Georgia,serif;color:#9c573f}.art-caption p{margin:0;font-size:13px;line-height:1.8;color:#665f50}.text-page{padding:31px 34px 23px;display:flex;flex-direction:column;border-left:1px solid #eee7d9}.chapter{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--coral);font-weight:700;margin:0 0 9px}.page-title{font:400 clamp(25px,2.6vw,36px)/1.14 Georgia,serif;margin:0 0 7px;letter-spacing:-.5px}.cn-title{margin:0;color:var(--muted);font-size:13px}.lines{margin:21px -12px 15px;display:grid;gap:3px;flex:1;align-content:start}.line{background:transparent;border:1px solid transparent;border-radius:9px;text-align:left;padding:10px 12px;display:block;width:100%;transition:background .15s}.line:hover{background:#f1f0e7}.line.active{background:#fff0c9;border-color:#e8cf8d;box-shadow:inset 3px 0 0 #bd7822}.speaker{display:block;font-size:10px;letter-spacing:1.3px;color:var(--coral);font-weight:700;margin-bottom:3px}.en{font:400 clamp(19px,1.78vw,24px)/1.45 Georgia,serif;display:block}.cn{display:block;color:var(--muted);font-size:13px;line-height:1.65;margin-top:5px}.hide-chinese .cn{display:none}.line-num{float:right;color:var(--muted);font:10px -apple-system,sans-serif;margin-left:6px;margin-top:5px}.words{border-top:1px solid var(--line);padding-top:14px;display:flex;gap:8px;flex-wrap:wrap}.word{background:#edf1e9;padding:6px 9px;border-radius:5px;font-size:12px;line-height:1.5}.word b{font-weight:500;margin-right:6px;color:var(--green)}.word span{color:#617160}.toolbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:transparent;border:0;border-radius:0;padding:2px 0;margin-top:18px}.play{background:var(--coral);border:0;color:#fff;min-width:112px;height:36px;border-radius:28px;padding:6px 16px}.stop{background:#fffdf7;border:1px solid #d4d0c3;color:var(--ink);padding:6px 12px;border-radius:25px;height:36px}.setting{font-size:12px;color:#52655e;display:flex;align-items:center;gap:7px}.setting select{height:36px;font-size:13px;padding:7px 24px 7px 10px;border:1px solid #d4d0c3;border-radius:6px;background:#fffdf7;color:var(--ink)}.setting select:focus-visible{outline:0;box-shadow:inset 0 -3px var(--green)}.setting input{accent-color:var(--green);width:17px;height:17px}.status{font-size:12px;color:#52655e;margin-left:auto;max-width:280px;line-height:1.5}.progress-track{height:3px;background:#e3dfd5;margin-top:14px;border-radius:2px;overflow:hidden}.progress-fill{height:100%;background:var(--coral);width:0;transition:width .12s linear}.navigation{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:15px 0 22px}.arrow{border:0;background:transparent;padding:10px 0;font-size:13px;min-width:64px;min-height:44px}.dots{display:flex;gap:5px;align-items:center}.dot{border:0;background:transparent;width:32px;height:34px;border-radius:50%;font-size:12px;color:var(--muted)}.dot[aria-current=page]{background:var(--ink);color:white}.checkpoint{display:grid;grid-template-columns:180px 1fr;gap:26px;background:#e6ece3;border-radius:10px;padding:24px 27px}.checkpoint .label{color:var(--green);font-size:11px;letter-spacing:2px;margin:0 0 6px;font-weight:700}.checkpoint .note{font-size:12px;color:#53685a;line-height:1.7;margin:0}.question{font:22px/1.35 Georgia,serif;margin:0 0 13px}.answers{display:flex;gap:8px;flex-wrap:wrap}.answer{font-size:13px;background:#f8fbf5;border:1px solid #c3cebf;border-radius:7px;min-height:42px;padding:9px 14px;text-align:left}.answer.chosen{border-color:var(--green);background:#315c50;color:white}.answer.wrong{background:#fff0e7;border-color:#ba694f;color:#8b321f}.feedback{font-size:13px;line-height:1.7;margin:10px 0 0;color:var(--green);min-height:22px}footer{display:flex;gap:15px;justify-content:space-between;flex-wrap:wrap;margin-top:24px;color:var(--muted);font-size:11px;line-height:1.7}footer a{color:var(--green)}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(min-width:1300px){.book{min-height:660px}}@media(max-width:960px){header{padding:20px 22px 8px}main{padding:0 22px 24px}.book{min-height:0}.text-page{padding:26px 24px 20px}.en{font-size:20px}.art-caption{padding:20px}.topline{align-items:start}.status{margin-left:0}.checkpoint{grid-template-columns:140px 1fr;gap:18px}.lines{margin-top:16px}.line{padding:8px 12px}}
+@media(max-width:700px){header{padding:18px 16px 10px}.edition{font-size:10px}.brand{font-size:10px;letter-spacing:1.5px}main{padding:0 14px 22px}.topline{display:block;margin:9px 0 17px}.topline h1{font-size:43px}.topline p{font-size:12px}.chapter-switch{margin-top:17px}.chapter-switch button{font-size:12px;padding:9px 13px}.book{grid-template-columns:1fr}.art{aspect-ratio:1}.art-caption{padding:12px 21px}.art-caption .scene{font-size:29px}.text-page{border-left:0;padding:25px 23px}.page-title{font-size:31px}.en{font-size:23px}.line{padding:11px 12px}.lines{margin-top:18px}.toolbar{gap:11px;padding:2px 0}.status{width:100%;max-width:none;min-height:18px}.checkpoint{display:block;padding:22px}.checkpoint .note{margin-bottom:16px}.checkpoint .label{margin-bottom:4px}.question{font-size:21px}.dots{gap:0}.dot{width:27px}.arrow{min-width:52px;font-size:12px}.navigation{gap:3px}.setting{font-size:12px}footer{font-size:10px}.word{font-size:12px}}
+@media(max-width:360px){.dots{flex:1;min-width:0;justify-content:center}.dot{width:22px;min-width:20px;padding:0}.arrow{min-width:44px}.brand{letter-spacing:1px}.edition{max-width:108px;text-align:right}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+@media print{header,.topline,.toolbar,.navigation,.progress-track,.checkpoint,footer{display:none}.book{box-shadow:none;display:block}.visual-page{max-width:55%;float:left;margin-right:20px}.text-page{border:0}.line{break-inside:avoid}}
+[hidden]{display:none!important}.dots{flex-wrap:wrap;justify-content:center;min-width:0;flex:1}.news-art{height:100%;padding:9%;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(145deg,#dcece8,#eef1df 65%,#c6dce0);color:#254c52;position:relative}.news-art:after{content:'';position:absolute;right:-15%;bottom:9%;width:110%;height:26%;border:1px solid #8db5b4;border-radius:50%;transform:rotate(-18deg);pointer-events:none}.news-kicker{font-size:11px;letter-spacing:2px;font-weight:700}.news-date{font-size:13px;letter-spacing:1px;margin-top:12px}.news-headline{font:italic clamp(29px,4vw,53px)/1.1 Georgia,serif;margin:16px 0}.news-number{font:clamp(55px,7vw,94px)/1 Georgia,serif;letter-spacing:-3px;margin:20px 0 8px}.news-caption{font-size:13px;line-height:1.8}.news-place{font-size:11px;letter-spacing:1px;margin-top:8px}.news-step{font-size:10px;letter-spacing:2px;border-top:1px solid #afc4bd;padding-top:14px;margin-top:25px;position:relative;z-index:1}.news-lesson{margin-top:20px;background:#fffcf5;border:1px solid var(--line);border-radius:12px;padding:25px 28px}.news-lesson h3{font:26px Georgia,serif;margin:8px 0 14px}.grammar-example{font:21px/1.6 Georgia,serif;color:var(--green)}.news-lesson p{line-height:1.8}.grammar-explanation,.news-notice,.news-sources{font-size:13px;color:#586963}.news-lesson details{border-top:1px solid var(--line);padding-top:13px;margin-top:13px}.news-lesson summary{cursor:pointer;font-size:14px;line-height:1.7}.news-sources a{color:var(--green);overflow-wrap:anywhere}.news-sources li{margin:7px 0}.news-notice{margin:20px 0 8px}.news-source-heading{font-size:12px;font-weight:600}@media(max-width:700px){.news-lesson{padding:22px}.news-number{font-size:66px}.news-headline{font-size:36px}.news-art{padding:8%}.news-step{margin-top:15px}}
+
+/* A viewport-sized reading stage keeps every control above the fold. */
+header{padding:10px 24px 6px}main{padding:0 24px 24px}
+.reader-stage{height:calc(100vh - var(--header-height,40px));height:calc(100dvh - var(--header-height,40px));display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:10px;padding-bottom:12px;min-height:320px}
+.topline{margin:4px 0;gap:12px;align-items:center}.topline h1{font-size:clamp(28px,3vw,42px);margin-bottom:3px}.topline p{font-size:12px}.chapter-switch button{padding:8px 12px}
+.book{min-height:0!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.visual-page{min-height:0;min-width:0;container-type:size;align-items:center;justify-content:center;padding-bottom:38px}
+.art{flex:none;width:min(100cqw,calc((100cqh - 38px)*var(--panel-ratio,1)));height:min(calc(100cqw / var(--panel-ratio,1)),calc(100cqh - 38px));aspect-ratio:auto!important}
+.art-caption{position:absolute;bottom:0;left:0;right:0;height:38px;padding:4px 16px;gap:10px}.art-caption .scene{font-size:25px}.art-caption p{font-size:11px;line-height:1.3}
+.text-page{min-width:0;min-height:0;padding:16px 22px 12px}.page-title{font-size:clamp(23px,2.2vw,30px)}.chapter{margin-bottom:6px}.cn-title{font-size:12px}
+.lines{min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;flex:1;margin:10px -8px 8px;padding:2px}.line{padding:8px}.en{font-size:clamp(18px,1.7vw,23px);line-height:1.4}.cn{font-size:12px}.words{flex-shrink:0;padding-top:8px;gap:5px}.word{padding:4px 6px;font-size:11px}
+.reader-controls{min-width:0}.toolbar{margin:0;padding:2px 0;gap:10px}.progress-track{margin-top:6px}.navigation{margin:4px 0 0;gap:6px}.arrow{min-height:38px}.dot{height:32px}.checkpoint{margin-top:10px}
+.news-art{padding:6%}.news-headline{font-size:clamp(22px,3vw,36px);margin:8px 0}.news-number{font-size:clamp(32px,5vw,62px);margin:8px 0}.news-step{margin-top:8px;padding-top:8px}.news-date{margin-top:6px}
+@media(max-width:850px){.topline{align-items:flex-start;flex-direction:column}.chapter-switch{margin-top:0}.status{flex-basis:100%;max-width:none;min-height:16px;font-size:11px}.toolbar{gap:6px 10px}.setting select{padding:6px}.topline h1{font-size:30px}}
+@media(max-width:700px){header{padding:8px 12px 4px}main{padding:0 10px 20px}.reader-stage{gap:7px;padding-bottom:8px}.topline{margin:0;gap:6px}.topline h1{font-size:27px}.topline p{font-size:11px}.chapter-switch{gap:4px}.chapter-switch button{font-size:11px;padding:6px 8px}.book{grid-template-columns:minmax(0,.3fr) minmax(0,.7fr)}.visual-page{padding-bottom:0}.art{width:min(100cqw,calc(100cqh*var(--panel-ratio,1)));height:min(calc(100cqw / var(--panel-ratio,1)),100cqh)}.art-caption{display:none}.text-page{padding:10px}.page-title{font-size:22px}.chapter{font-size:8px;letter-spacing:1px}.en{font-size:18px}.cn{font-size:11px}.words{max-height:55px;overflow:auto}.toolbar{padding:2px 0;gap:5px 8px}.play{min-width:98px;padding:6px 12px}.stop{padding:6px 9px}.setting{font-size:11px}.setting select{font-size:12px}.status{line-height:1.2}.dot{width:24px;height:28px;padding:0}.navigation{flex-wrap:nowrap}.dots{order:0;flex:1 1 0;min-width:0;flex-wrap:nowrap;justify-content:flex-start;gap:2px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}.dots::-webkit-scrollbar{display:none}.dots .dot{flex:0 0 24px}.dots .dot:focus-visible{outline-offset:-3px}.navigation #next{flex:0 0 auto;margin-left:auto;white-space:nowrap}.arrow{min-height:30px}.news-art{padding:8px}.news-kicker,.news-date,.news-place,.news-step{font-size:8px;letter-spacing:0}.news-headline{font-size:18px;overflow-wrap:anywhere}.news-number{font-size:24px;letter-spacing:-1px;overflow-wrap:anywhere}.news-caption{font-size:10px}.news-step{display:none}}
+@media print{.reader-stage{display:block;height:auto}.reader-controls{display:none}.book{display:block}.visual-page{container-type:normal}.art{width:100%;height:auto;aspect-ratio:1!important}.lines{overflow:visible}.text-page{display:block}}
+
+.visual-page.individual-art{overflow:hidden}
+.visual-page.individual-art .art{position:absolute;inset:0 0 38px;transform:none;width:100%;height:calc(100% - 38px)}
+.visual-page.individual-art .art img{width:100%!important;height:100%!important;left:0!important;top:0!important;object-fit:cover;object-position:center}
+.visual-page.individual-art .art-caption{z-index:1}
+@media(max-width:700px){.visual-page.individual-art .art{inset:0;height:100%}.visual-page.individual-art .art img{object-fit:contain}}
+@media screen and (max-width:700px){
+  .book{grid-template-columns:minmax(0,1fr);grid-template-rows:clamp(80px,13dvh,110px) minmax(0,1fr)}
+  .visual-page:has(#newsArtwork:not([hidden])) .art{width:100%;height:100%}
+  .visual-page.individual-art .art img{object-fit:cover}
+  .text-page{display:block;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding:12px 14px 14px}
+  .lines{overflow:visible;overscroll-behavior:auto;scrollbar-gutter:auto;flex:none}
+  .words{max-height:none;overflow:visible}
+}
+
+body.vocabulary-open{overflow:hidden}
+.vocabulary-failure{margin:6px 2px 0;color:#8b321f;font-size:12px;line-height:1.4}
+.vocabulary-backdrop{position:fixed;inset:0;z-index:3000;display:flex;align-items:center;justify-content:center;padding:16px;background:#172f34a8}
+.vocabulary-dialog{width:min(100%,520px);max-height:min(80dvh,640px);display:flex;flex-direction:column;overflow:hidden;background:var(--paper);border-radius:16px;box-shadow:0 24px 70px #10272555}
+.vocabulary-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px 12px;border-bottom:1px solid var(--line)}
+.vocabulary-head h2{margin:0;font-size:19px;font-weight:600}
+.vocabulary-close{flex:none;width:36px;height:36px;border:1px solid var(--line);border-radius:50%;background:transparent;font-size:22px;line-height:1}
+.vocabulary-body{min-height:0;overflow-y:auto;padding:18px 20px 24px;overscroll-behavior:contain}
+.vocabulary-help{margin:0 0 12px;color:var(--muted);font-size:13px;line-height:1.5}
+.vocabulary-sentence{margin:0;font:21px/2.15 Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere}
+.vocabulary-word{display:inline;border:1px solid transparent;border-radius:6px;padding:2px 3px;background:transparent;font:inherit;color:inherit;vertical-align:baseline}
+.vocabulary-word:hover{background:#f1f0e7}
+.vocabulary-word[aria-pressed=true]{background:#fff0c9;border-color:#d8a54c;box-shadow:inset 0 -2px 0 #bd7822}
+.vocabulary-message{min-height:20px;margin:14px 0 0;color:var(--muted);font-size:13px;line-height:1.5}
+.vocabulary-message.error{color:#8b321f}
+.vocabulary-actions{flex:none;padding:14px 20px max(14px,env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--paper)}
+.vocabulary-save{width:100%;min-height:44px;border:0;border-radius:24px;background:var(--coral);color:#fff;padding:10px 16px;font-weight:600}
+.vocabulary-save:not(:disabled):hover{filter:brightness(.92)}
+.vocabulary-save:disabled{opacity:.48}
+@media(max-width:700px){.vocabulary-backdrop{align-items:flex-end;padding:0}.vocabulary-dialog{width:100%;max-height:min(82dvh,680px);border-radius:18px 18px 0 0}.vocabulary-head{padding:14px 16px 10px}.vocabulary-body{padding:16px}.vocabulary-actions{padding:12px 16px max(12px,env(safe-area-inset-bottom))}}
+</style>
+</head>
+<body>
+<header><div class="brand"><b aria-hidden="true">✳</b> LITTLE STORY LIBRARY</div><div class="edition">六年级英语 · 科技读本</div></header>
+<main>
+<section class="reader-stage" aria-label="阅读与播放">
+  <div class="topline"><div><h1 lang="en">I Type “Snow,” and the World Changes?</h1><p>我说“下雪”，眼前的世界就变了？</p></div><nav class="chapter-switch" aria-label="选择故事"><button id="chapter1" aria-pressed="true">01 用文字改变世界</button><button id="chapter2" aria-pressed="false">02 发现问题，创造世界</button><button id="chapter3" aria-pressed="false" hidden>03 时文</button></nav></div>
+  <article class="book" aria-label="有声绘本当前页">
+    <div class="visual-page"><div class="art"><img id="art" alt=""><div id="newsArtwork" class="news-art" role="img" hidden><div><div class="news-kicker">FIELD NOTES / GENIE WORLD MODEL</div><div id="newsDate" class="news-date"></div><div id="newsHeadline" class="news-headline" lang="en"></div></div><div><div id="newsNumber" class="news-number" lang="en"></div><div id="newsCaption" class="news-caption"></div><div id="newsPlace" class="news-place"></div></div><div id="newsStep" class="news-step"></div></div></div><div class="art-caption"><span class="scene" id="sceneNumber" aria-hidden="true">01</span><p id="artCaption"></p></div></div>
+    <section class="text-page" aria-labelledby="pageTitle"><p class="chapter" id="chapter"></p><h2 class="page-title" id="pageTitle" lang="en"></h2><p class="cn-title" id="cnTitle"></p><div class="lines" id="lines"></div><div class="words" id="words" aria-label="词语小口袋"></div></section>
+  </article>
+  <div class="reader-controls">
+  <div class="toolbar" aria-label="朗读控制">
+    <button class="play" id="play">▶ 开始朗读</button><button class="stop" id="restart" aria-label="停止并回到本页开头">↺ 本页重听</button>
+    <label class="setting">模式<select id="mode"><option value="all">连续听故事</option><option value="page">只听这一页</option><option value="echo">留白跟读</option></select></label>
+    <label class="setting">语速<select id="speed"><option value="0.8">0.8× 慢速</option><option value="1" selected>1× 自然</option><option value="1.15">1.15×</option></select></label>
+    <label class="setting"><input type="checkbox" id="translation" checked>中文</label>
+    <div id="status" class="status" role="status" aria-live="polite">点击开始朗读，或点一句听一句。</div>
+  </div>
+  <div class="vocabulary-failure" id="vocabularyFailure" role="alert" hidden></div>
+  <div class="progress-track" role="progressbar" aria-label="本页朗读进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress"><div class="progress-fill" id="fill"></div></div>
+  <nav class="navigation" aria-label="读本导航"><div class="dots" id="dots"></div><button class="arrow" id="next" type="button" aria-label="向下滚动整页一屏，查看更多内容">更多内容 ↓</button></nav>
+  </div>
+</section>
+  <section class="checkpoint" aria-label="读后小问题"><div><p class="label">LITTLE CHECKPOINT</p><p class="note">读一读，想一想。<br>答案就在本页课文里。</p></div><div><h3 id="question" class="question" lang="en"></h3><div class="answers" id="answers"></div><p class="feedback" id="feedback" aria-live="polite"></p></div></section>
+  <section id="newsLesson" class="news-lesson" aria-label="时文语法与新闻来源" hidden><p class="chapter">AI / WORDS AND VIRTUAL WORLDS</p><h3 id="grammarTitle"></h3><p id="grammarExample" class="grammar-example" lang="en"></p><p id="grammarExplanation" class="grammar-explanation"></p><details id="grammarExercise"><summary id="grammarQuestion"></summary><p id="grammarAnswer"></p></details><section id="newsReview" class="news-context" aria-label="从课文看到未来" hidden><p class="news-source-heading">从课文看到未来</p><p id="newsConnection" class="grammar-explanation"></p><p id="newsTrend" class="grammar-explanation"></p><p id="newsBoundary" class="grammar-explanation"></p><p id="newsAction" class="grammar-explanation"></p></section><p id="newsNotice" class="news-notice"></p><p class="news-source-heading">事实来源 · 链接需联网打开</p><ul id="newsSources" class="news-sources"></ul></section>
+  <section class="news-lesson reader-context" aria-label="世界模型与英语阅读笔记">
+    <p class="chapter">FIELD NOTES / GENIE WORLD MODEL</p>
+    <h3>我说“下雪”，眼前的世界就变了？</h3>
+<p>想象电脑屏幕里有一棵树、一条小路和一片晴天草地。你在键盘上输入 Make it snow.，屏幕中的世界逐渐变成雪景；再按键前进，换个角度探索。这是本册根据 Google DeepMind 介绍的 Genie 4 能力创作的想象体验，不是产品实测或官方同款雪景演示复述。</p>
+<h3>用文字改变虚拟世界</h3>
+<p>Google DeepMind 于2026年10月27日介绍 Genie 4：用户可以按键导航、控制视角，并在运行过程中用文字修改虚拟天气、加入人物或物体；环境声音也可与画面同时生成。标题中的“我说”指表达想法，正文的 type 明确指键盘输入。这里改变的是屏幕中的虚拟场景，环境声音生成也不等于语音命令输入。</p>
+<h3>看起来美丽，也需要保持连贯</h3>
+<p>这还是早期研究。较长探索或复杂修改时，细节、物体与位置关系可能漂移，复杂物理、空间、声音和文字准确性也有限制。第9—12句的“回头后树可能不同”是可能问题的教学示意，不是本次实测发现。Things should stay in place 表达我们对稳定场景的设计期待，并非产品保证。</p>
+<p>截至2026年10月28日，Genie 4 为可信测试者的研究预览；面向 Project Genie 的 Google AI Ultra 用户和部分开发者的更广泛入口属于后续安排。本册使用原创绘本与通用屏幕示意，不是精确产品界面、语音或增强现实实测。纸上创作活动不要求注册、付费或访问产品，也不保证设计规则已能被严格执行。</p>
+<h3>用六年级英语介绍能力与计划</h3>
+<p><strong>六上 Unit 8 · 科技与生活、现在时、意群朗读。</strong>围绕 How does technology change your life?，迁移 screen、change 和 can 能力说明，阅读 stands、covers、needs 等现在时表达。这是原创配套阅读，不是教材新增课文。</p>
+<p><strong>六上 Unit 5 · will 与 should。</strong>I will… 表达自己的设计计划。教材中的 should 表达建议或义务，本册将它迁移为对场景稳定性的期待。Make it snow. 与 Turn left. 是简短指令；What would you create first? 作为整块提问理解。</p>
+<p class="grammar-example" lang="en">You press a key / and move forward.<br>I will change the weather, / but keep the house in place.</p>
+<details><summary>设计一个会变化的世界</summary><p>在纸上画一个地方，写一条希望发生的变化，再写一条希望保留的规则。例如 Make it snow. Keep the house in place. 分别圈出“可以改变”和“应该保留”的内容。纸上规则是设计目标，不表示产品已经能保证执行。</p></details>
+<details><summary>看清能力，也看清边界</summary><p>用文字改变虚拟天气 → 官方介绍的能力；这棵小树旁的小路被白雪覆盖 → 本册原创想象情境；对电脑说话就能改变现实天气 → 未证实且不属于本册能力范围的说法。作品看起来逼真，不自动说明真实物理、空间和事实都准确。</p></details>
+<details><summary>读后再问一个问题</summary><p>如果转一圈回来，你希望哪些东西仍在原处？用 I will… 写一条设计计划，再用 Keep… 写一条保留规则。可以在纸上完成，不需要产品账号。</p></details>
+    <p class="news-source-heading">Google 官方资料 · 链接需联网打开</p>
+    <ul class="news-sources"><li><a href="https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/" target="_blank" rel="noopener noreferrer">Google DeepMind：Genie 4: A new generation of world simulation（2026-10-27）</a></li><li><a href="https://deepmind.google/models/genie/" target="_blank" rel="noopener noreferrer">Google DeepMind：Genie 模型介绍</a></li></ul>
+  </section>
+  <footer><span>我说“下雪”，眼前的世界就变了？ · 原创科技读本 · 英语合成朗读</span><span>图片与音频随课程加载 · 点击句子可单独听读</span></footer>
+  <noscript>请在支持 JavaScript 的浏览器中打开此读本。也可<a href="audio/genie-snow-world-full.m4a">单独播放完整朗读</a>。</noscript>
+</main>
+<div class="vocabulary-backdrop" id="vocabularyBackdrop" hidden>
+  <section class="vocabulary-dialog" id="vocabularyDialog" role="dialog" aria-modal="true" aria-labelledby="vocabularyTitle" tabindex="-1">
+    <div class="vocabulary-head"><h2 id="vocabularyTitle">标记不认识的单词</h2><button class="vocabulary-close" id="vocabularyClose" type="button" aria-label="关闭选词">×</button></div>
+    <div class="vocabulary-body"><p class="vocabulary-help">点选这句话里不认识的单词；再次点击可取消。</p><p class="vocabulary-sentence" id="vocabularySentence" lang="en"></p><p class="vocabulary-message" id="vocabularyMessage" role="status" aria-live="polite"></p></div>
+    <div class="vocabulary-actions"><button class="vocabulary-save" id="vocabularySave" type="button" disabled>保存到生词本</button></div>
+  </section>
+</div>
+<script id="book-data" type="application/json">{"panelAspect":1.5,"title":"I Type “Snow,” and the World Changes?","subtitle":"六年级科技读本","sourceManifestId":"english-reader-grade6-genie-snow-world-2026","sourceHash":"dc36c63c735cbb147a3cb751d09be4dc807ed691b848d12c1fbf53f08ffa7b0e","sourceNote":"根据 Google DeepMind 的 Genie 4 介绍创作的原创雪景想象：用键盘输入文字改变虚拟天气，不是语音、AR或产品实测。Genie 4 为可信测试者研究预览；事实核对日期：2026-10-28。","pictureFile":"images/page-01-make-it-snow.jpg","picture":"images/page-01-make-it-snow.jpg","lines":[{"id":1,"speaker":"Narrator","text":"Imagine a sunny world on your computer screen.","chinese":"想象一下，电脑屏幕上有一个阳光明媚的世界。","audio":"audio/line-01.m4a","duration":3.12},{"id":2,"speaker":"Narrator","text":"A small tree stands beside a winding path.","chinese":"一棵小树立在一条蜿蜒的小路旁。","audio":"audio/line-02.m4a","duration":3.28},{"id":3,"speaker":"Narrator","text":"You type, “Make it snow.”","chinese":"你输入：“让这里下雪吧。”","audio":"audio/line-03.m4a","duration":2.56},{"id":4,"speaker":"Narrator","text":"Soon, white snow covers the grass and the path.","chinese":"很快，白雪覆盖了草地和小路。","audio":"audio/line-04.m4a","duration":4.08},{"id":5,"speaker":"Narrator","text":"You press a key and move forward.","chinese":"你按下一个按键，向前移动。","audio":"audio/line-05.m4a","duration":2.4},{"id":6,"speaker":"Narrator","text":"Turn left, and you see the tree from another side.","chinese":"向左转，你从另一侧看到了那棵树。","audio":"audio/line-06.m4a","duration":3.84},{"id":7,"speaker":"Narrator","text":"You can explore the world while changing it with words.","chinese":"你可以一边探索这个世界，一边用文字改变它。","audio":"audio/line-07.m4a","duration":3.2},{"id":8,"speaker":"Narrator","text":"The world can have sounds, too, like wind in the trees.","chinese":"这个世界还可以有声音，比如风吹过树林的声音。","audio":"audio/line-08.m4a","duration":3.6},{"id":9,"speaker":"Narrator","text":"But a beautiful world can still make mistakes.","chinese":"不过，美丽的世界仍然可能出错。","audio":"audio/line-09.m4a","duration":3.6},{"id":10,"speaker":"Narrator","text":"A tree may look different when you turn back.","chinese":"当你转过身时，一棵树可能看起来不一样了。","audio":"audio/line-10.m4a","duration":2.72},{"id":11,"speaker":"Narrator","text":"Things should stay in place, but sometimes they do not.","chinese":"物体本应该留在原处，但有时并非如此。","audio":"audio/line-11.m4a","duration":3.36},{"id":12,"speaker":"Narrator","text":"AI still needs to get better at keeping a world together.","chinese":"人工智能还需要进步，才能更好地让一个世界保持连贯。","audio":"audio/line-12.m4a","duration":3.92},{"id":13,"speaker":"Narrator","text":"Now, it is your turn to imagine a world.","chinese":"现在，轮到你来想象一个世界了。","audio":"audio/line-13.m4a","duration":3.04},{"id":14,"speaker":"Narrator","text":"I will design a snowy island with a warm little house.","chinese":"我要设计一座雪中的小岛，岛上有一间温暖的小屋。","audio":"audio/line-14.m4a","duration":3.6},{"id":15,"speaker":"Narrator","text":"I will change the weather, but keep the house in place.","chinese":"我要改变天气，但让小屋留在原处。","audio":"audio/line-15.m4a","duration":3.28},{"id":16,"speaker":"Narrator","text":"What would you create first?","chinese":"你想先创造什么？","audio":"audio/line-16.m4a","duration":2.0}],"pages":[{"title":"A Sunny World Turns White","chineseTitle":"敲下几个字，晴天变雪景","chapter":"01 用文字改变世界 · A Sunny World Turns White","imageFile":"images/page-01-make-it-snow.jpg","alt":"原创想象情境：键盘输入 Make it snow.，电脑屏幕中的小树和蜿蜒小路从晴天草地过渡到白雪覆盖，变化仅在虚拟场景内。","imagePosition":"50% 70%","words":[["computer screen","电脑屏幕"],["winding path","蜿蜒的小路"],["type","用键盘输入"],["cover","覆盖"]],"question":"What does the learner type?","options":["Make it snow.","Close the window.","Play a song."],"correctIndex":0,"feedback":"第3句明确给出键盘输入的文字：Make it snow.。","lines":[1,2,3,4],"image":"images/page-01-make-it-snow.jpg"},{"title":"Walk into Your Idea","chineseTitle":"按下按键，换个角度探索","chapter":"01 用文字改变世界 · Walk into Your Idea","imageFile":"images/page-02-explore-the-world.jpg","alt":"原创探索示意：蓝袖口的手按键，屏幕中的视角移到小树另一侧，雪路向前延伸，风吹起树梢积雪。","imagePosition":"50% 55%","words":[["press a key","按下一个按键"],["move forward","向前移动"],["turn left","向左转"],["explore","探索"]],"question":"How does the learner move forward?","options":["By opening a real door.","By pressing a key.","By changing the weather."],"correctIndex":1,"feedback":"第5句说明按键与向前移动的关系：press a key and move forward。","lines":[5,6,7,8],"image":"images/page-02-explore-the-world.jpg"},{"title":"Beautiful, but Not Perfect","chineseTitle":"回头看，世界也会出错","chapter":"02 发现问题，创造世界 · Beautiful, but Not Perfect","imageFile":"images/page-03-world-can-drift.jpg","alt":"可能问题的原创示意：回头前后同一小路旁的树形和位置发生变化，铅笔指出差异，说明生成世界可能无法保持所有细节。","imagePosition":"50% 50%","words":[["make mistakes","出错"],["turn back","转身；回头"],["stay in place","留在原处"],["keep a world together","让一个世界保持连贯"]],"question":"What problem may happen?","options":["Every world is always perfect.","The learner changes real weather.","A tree looks different after turning back."],"correctIndex":2,"feedback":"第10句用 may 表示可能出现的问题：回头后树可能看起来不同，并非本次实测。","lines":[9,10,11,12],"image":"images/page-03-world-can-drift.jpg"},{"title":"What Would You Create First?","chineseTitle":"轮到你，设计自己的世界","chapter":"02 发现问题，创造世界 · What Would You Create First?","imageFile":"images/page-04-design-your-world.jpg","alt":"纸上创作活动：孩子设计雪中小岛和暖窗小屋，通过晴雪两幅小草图规划天气变化，同时让小屋保留在相同位置。","imagePosition":"50% 68%","words":[["design / create","设计 / 创造"],["snowy island","雪中的小岛"],["weather","天气"],["keep … in place","让……留在原处"]],"question":"What does the learner want to keep in place?","options":["The little house.","The falling snow.","The wind."],"correctIndex":0,"feedback":"第14—15句说出小岛设计计划，以及希望保留的小屋位置。","lines":[13,14,15,16],"image":"images/page-04-design-your-world.jpg"}],"chapters":[{"label":"01 用文字改变世界","startLine":1,"startPage":0},{"label":"02 发现问题，创造世界","startLine":9,"startPage":2}]}</script>
+<script>
+'use strict';
+const book=JSON.parse(document.getElementById('book-data').textContent);
+document.documentElement.style.setProperty('--panel-ratio',book.panelAspect||1);
+new ResizeObserver(entries=>document.documentElement.style.setProperty('--header-height',entries[0].target.getBoundingClientRect().height+'px')).observe(document.querySelector('header'));
+const $=id=>document.getElementById(id);
+// Older readers share this template and retain their existing two four-page chapters.
+const chapters=book.chapters||[{startPage:0},{startPage:4}];
+chapters.forEach((chapter,i)=>{if(chapter.label)$('chapter'+(i+1)).textContent=chapter.label});
+const audio=new Audio(); audio.preload='auto';
+let page=0,offset=0,playing=false,single=false,token=0,echoTimer=null,echoWaiting=false,echoDeadline=0,echoRemaining=0;
+const answered=new Map();
+let selectedLineId=null;
+const VOCABULARY_WORDS=/[A-Za-z]+(?:['’-][A-Za-z]+)*/g;
+let vocabularyMarker=null,vocabularyExpected=false;
+let vocabularyHost=null,vocabularyAdapter=null,vocabularyState='standalone';
+let vocabularyResolve,vocabularyReject,vocabularyTimer=null,vocabularySession=0;
+let vocabularyLoaded=null,vocabularyStored=null,vocabularyDraft=null,vocabularyRequest=null,vocabularyBusy=false,vocabularyTrigger=null;
+let vocabularyAdapterReady=null;
+function vocabularyFailure(){
+  if(vocabularyState==='failed')return;
+  const wasWaiting=vocabularyState==='waiting';
+  vocabularyState='failed';vocabularyAdapter=null;vocabularySession++;clearTimeout(vocabularyTimer);
+  const moduleMessage=typeof window.weeklyVocabularyModuleMessage==='string'?window.weeklyVocabularyModuleMessage.trim():'';
+  const message=moduleMessage?'生词功能加载失败，请重新打开读本。'+moduleMessage:'生词功能加载失败，请重新打开读本';
+  $('vocabularyFailure').textContent=message;$('vocabularyFailure').hidden=false;
+  if(wasWaiting)vocabularyReject(new Error(message));
+  if(!$('vocabularyBackdrop').hidden){vocabularyLoaded=null;vocabularyBusy=false;vocabularyMessage(message,true);vocabularySaveState()}
+}
+function vocabularyAcceptAdapter(){
+  if(vocabularyState!=='waiting')return;
+  const candidate=window.weeklyVocabularyAdapter;
+  if(!candidate)return;
+  if(candidate.version!==1||typeof candidate.loadSentenceSelection!=='function'||typeof candidate.saveSentenceSelection!=='function'){vocabularyFailure();return}
+  vocabularyAdapter=candidate;vocabularyState='ready';clearTimeout(vocabularyTimer);vocabularyResolve(candidate);mark();
+}
+function vocabularyInitialize(){
+  if(window.self===window.top)return;
+  vocabularyMarker=document.getElementById('weekly-vocabulary-host');
+  if(!vocabularyMarker)return;
+  vocabularyExpected=true;vocabularyState='waiting';
+  vocabularyAdapterReady=new Promise((resolve,reject)=>{vocabularyResolve=resolve;vocabularyReject=reject});
+  vocabularyAdapterReady.catch(()=>{});
+  window.addEventListener('weekly-vocabulary-adapter-ready',vocabularyAcceptAdapter);
+  window.addEventListener('weekly-vocabulary-adapter-error',vocabularyFailure);
+  try{
+    const config=JSON.parse(vocabularyMarker.textContent);
+    if(config.version!==1||typeof config.resourceId!=='string'||!config.resourceId||typeof config.assetPath!=='string'||!config.assetPath)throw new Error('Invalid vocabulary host marker');
+    vocabularyHost=config;
+  }catch(error){vocabularyFailure()}
+  if(vocabularyState==='waiting'){
+    if(window.weeklyVocabularyModuleError)vocabularyFailure();
+    else vocabularyAcceptAdapter();
+    if(vocabularyState==='waiting')vocabularyTimer=setTimeout(vocabularyFailure,10000);
+  }
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',vocabularyInitialize,{once:true});
+else vocabularyInitialize();
+function vocabularyKey(surface){return surface.replace(/’/g,"'").toLowerCase()}
+function vocabularyMessage(message,isError=false){const node=$('vocabularyMessage');node.textContent=message;node.classList.toggle('error',isError)}
+function vocabularyWords(){return [...vocabularyDraft].sort()}
+function vocabularySaveState(){
+  const button=$('vocabularySave');
+  const changed=vocabularyLoaded&&JSON.stringify(vocabularyWords())!==JSON.stringify([...vocabularyStored].sort());
+  button.disabled=!changed||vocabularyBusy||vocabularyState!=='ready';
+  button.setAttribute('aria-busy',String(vocabularyBusy));
+  $('vocabularySentence').querySelectorAll('.vocabulary-word').forEach(word=>{
+    word.disabled=vocabularyBusy||Boolean(vocabularyRequest);
+    word.setAttribute('aria-pressed',String(Boolean(vocabularyDraft&&vocabularyDraft.has(word.dataset.key))));
+  });
+}
+function vocabularyClosePicker(restoreFocus=true){
+  vocabularySession++;$('vocabularyBackdrop').hidden=true;document.body.classList.remove('vocabulary-open');
+  const trigger=vocabularyTrigger;vocabularyTrigger=null;vocabularyLoaded=null;vocabularyStored=null;vocabularyDraft=null;vocabularyRequest=null;vocabularyBusy=false;
+  if(restoreFocus&&trigger&&trigger.isConnected)trigger.focus();
+}
+async function vocabularyHash(sentence){
+  if(!globalThis.crypto||!crypto.subtle)throw new Error('无法校验句子版本，请在安全连接中重新打开读本');
+  const bytes=new TextEncoder().encode(sentence);
+  const digest=await crypto.subtle.digest('SHA-256',bytes);
+  return Array.from(new Uint8Array(digest),byte=>byte.toString(16).padStart(2,'0')).join('');
+}
+function vocabularyValidateLoad(response,line,hash){
+  if(!response||response.version!==1||response.resourceId!==vocabularyHost.resourceId||response.assetPath!==vocabularyHost.assetPath||response.sentenceId!==String(line.id)||response.sentenceHash!==hash||response.sentenceText!==line.text||!Number.isSafeInteger(response.revision)||response.revision<0||!Array.isArray(response.tokens)||!Array.isArray(response.selectedWords))throw new Error('服务端返回的句子与当前读本不一致，请重新打开读本');
+  const expected=[...line.text.matchAll(VOCABULARY_WORDS)].map(match=>({key:vocabularyKey(match[0]),surface:match[0],start:match.index,length:match[0].length}));
+  if(response.tokens.length!==expected.length||response.tokens.some((item,index)=>!item||item.key!==expected[index].key||item.surface!==expected[index].surface||item.start!==expected[index].start||item.length!==expected[index].length))throw new Error('服务端分词与当前句子不一致，请重新打开读本');
+  const keys=new Set(expected.map(item=>item.key));
+  if(response.selectedWords.some(key=>typeof key!=='string'||!keys.has(key))||new Set(response.selectedWords).size!==response.selectedWords.length)throw new Error('服务端选词状态无效，请重新打开读本');
+  return expected;
+}
+function vocabularyRenderWords(sentence,tokens){
+  const node=$('vocabularySentence');node.replaceChildren();let cursor=0;
+  for(const token of tokens){
+    node.append(document.createTextNode(sentence.slice(cursor,token.start)));
+    const button=document.createElement('button');button.type='button';button.className='vocabulary-word';button.dataset.key=token.key;button.textContent=token.surface;button.setAttribute('aria-pressed',String(vocabularyDraft.has(token.key)));
+    button.onclick=()=>{if(vocabularyBusy||vocabularyRequest)return;vocabularyDraft.has(token.key)?vocabularyDraft.delete(token.key):vocabularyDraft.add(token.key);vocabularyMessage('');vocabularySaveState()};
+    node.append(button);cursor=token.start+token.length;
+  }
+  node.append(document.createTextNode(sentence.slice(cursor)));vocabularySaveState();
+}
+async function vocabularyOpenPicker(line,trigger){
+  stop();setStatus('已暂停。');const session=++vocabularySession;
+  vocabularyTrigger=trigger;vocabularyLoaded=null;vocabularyStored=null;vocabularyDraft=null;vocabularyRequest=null;vocabularyBusy=false;
+  $('vocabularyBackdrop').hidden=false;document.body.classList.add('vocabulary-open');
+  $('vocabularySentence').textContent=line.text;vocabularyMessage('正在读取已保存的生词…');vocabularySaveState();$('vocabularyClose').focus();
+  try{
+    if(vocabularyState==='failed')throw new Error('生词功能加载失败，请重新打开读本');
+    const adapter=await vocabularyAdapterReady;
+    if(session!==vocabularySession)return;
+    if(vocabularyState!=='ready')throw new Error('生词功能加载失败，请重新打开读本');
+    const hash=await vocabularyHash(line.text);
+    if(session!==vocabularySession)return;
+    const response=await adapter.loadSentenceSelection({sentenceId:String(line.id),sentenceHash:hash});
+    if(session!==vocabularySession)return;
+    const tokens=vocabularyValidateLoad(response,line,hash);
+    vocabularyLoaded=response;vocabularyStored=new Set(response.selectedWords);vocabularyDraft=new Set(response.selectedWords);
+    vocabularyRenderWords(line.text,tokens);vocabularyMessage('');
+  }catch(error){
+    if(session!==vocabularySession)return;
+    vocabularyLoaded=null;vocabularyMessage(error&&error.message?error.message:'读取生词失败，请重试',true);vocabularySaveState();
+  }
+}
+async function vocabularySavePicker(){
+  if(!vocabularyLoaded||vocabularyBusy||$('vocabularySave').disabled||vocabularyState!=='ready')return;
+  const session=vocabularySession;
+  try{
+    if(!vocabularyRequest){
+      if(!globalThis.crypto||typeof crypto.randomUUID!=='function')throw new Error('无法生成保存请求，请在安全连接中重新打开读本');
+      vocabularyRequest={requestId:crypto.randomUUID(),sentenceId:vocabularyLoaded.sentenceId,sentenceHash:vocabularyLoaded.sentenceHash,expectedRevision:vocabularyLoaded.revision,selectedWords:vocabularyWords()};
+    }
+    vocabularyBusy=true;vocabularyMessage('正在保存…');vocabularySaveState();
+    const receipt=await vocabularyAdapter.saveSentenceSelection(vocabularyRequest);
+    if(session!==vocabularySession)return;
+    const request=vocabularyRequest;
+    if(!receipt||receipt.version!==1||receipt.requestId!==request.requestId||receipt.resourceId!==vocabularyHost.resourceId||receipt.assetPath!==vocabularyHost.assetPath||receipt.sentenceId!==request.sentenceId||receipt.sentenceHash!==request.sentenceHash||receipt.revision!==request.expectedRevision+1||!Array.isArray(receipt.selectedWords)||JSON.stringify([...receipt.selectedWords].sort())!==JSON.stringify(request.selectedWords))throw new Error('保存回执与本次选词不一致，请重试');
+    vocabularyClosePicker();setStatus('已保存到生词本');
+  }catch(error){
+    if(session!==vocabularySession)return;
+    vocabularyBusy=false;vocabularyMessage(error&&error.message?error.message:'保存失败，请重试',true);vocabularySaveState();
+  }
+}
+function vocabularyTrapKeys(event){
+  if($('vocabularyBackdrop').hidden)return;
+  if(event.key==='Escape'){event.preventDefault();event.stopImmediatePropagation();vocabularyClosePicker();return}
+  if(event.key==='Tab'){
+    const controls=Array.from($('vocabularyDialog').querySelectorAll('button:not(:disabled)'));
+    const first=controls[0],last=controls[controls.length-1];
+    if(!first){event.preventDefault();$('vocabularyDialog').focus()}
+    else if(event.shiftKey&&(document.activeElement===first||!$('vocabularyDialog').contains(document.activeElement))){event.preventDefault();last.focus()}
+    else if(!event.shiftKey&&(document.activeElement===last||!$('vocabularyDialog').contains(document.activeElement))){event.preventDefault();first.focus()}
+    event.stopImmediatePropagation();return;
+  }
+  if(event.key==='ArrowRight'||event.key==='ArrowLeft'||event.code==='Space')event.stopImmediatePropagation();
+}
+document.addEventListener('keydown',vocabularyTrapKeys,true);
+$('vocabularyClose').onclick=()=>vocabularyClosePicker();
+$('vocabularySave').onclick=vocabularySavePicker;
+window.addEventListener('pagehide',()=>vocabularyClosePicker(false));
+const currentLine=()=>book.lines[book.pages[page].lines[offset]-1];
+function setStatus(text){$('status').textContent=text}
+function updatePlay(){ $('play').textContent=playing?'Ⅱ 暂停':'▶ '+(audio.currentTime>0||echoRemaining?'继续朗读':'开始朗读');$('play').setAttribute('aria-label',playing?'暂停朗读':'开始或继续朗读') }
+function clearEcho(){clearTimeout(echoTimer);echoTimer=null;echoWaiting=false;echoRemaining=0}
+function stop(){token++;playing=false;audio.pause();audio.currentTime=0;clearEcho();updatePlay()}
+function readingBox(){const lines=$('lines');return matchMedia('(max-width:700px)').matches?lines.closest('.text-page'):lines}
+function updateReadingNavigation(){$('next').disabled=window.innerHeight<=0||document.documentElement.scrollHeight-window.innerHeight-window.scrollY<=1}
+function scrollReadingScreen(){if($('next').disabled)return;window.scrollBy({top:window.innerHeight,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});updateReadingNavigation()}
+function revealLine(){const lines=$('lines'),box=readingBox(),el=lines.children[offset];if(!el)return;const a=el.getBoundingClientRect(),b=box.getBoundingClientRect();if(a.top<b.top||a.bottom>b.bottom)box.scrollTop+=a.top-b.top-4}
+function mark(){document.querySelectorAll('.line').forEach((el,i)=>{const id=book.pages[page].lines[i],selected=id===selectedLineId;el.classList.toggle('active',selected);el.setAttribute('aria-pressed',String(selected));el.setAttribute('aria-label',selected&&vocabularyState==='ready'?'再次点击第 '+id+' 句标记不认识的单词':'播放第 '+id+' 句：'+book.lines[id-1].text)})}
+function progress(){const p=book.pages[page];const total=p.lines.reduce((n,id)=>n+book.lines[id-1].duration,0);const elapsed=audio.getAttribute('src')?Math.min(audio.currentTime,currentLine().duration):0;const done=p.lines.slice(0,offset).reduce((n,id)=>n+book.lines[id-1].duration,0)+elapsed;const value=Math.min(100,Math.round(done/total*100));$('fill').style.width=value+'%';$('progress').setAttribute('aria-valuenow',String(value))}
+function revealPageNumber(){if(!matchMedia('(max-width:700px)').matches)return;const box=$('dots'),current=box.querySelector('[aria-current=page]');if(!current)return;const a=current.getBoundingClientRect(),b=box.getBoundingClientRect();if(a.left<b.left)box.scrollLeft-=b.left-a.left;else if(a.right>b.right)box.scrollLeft+=a.right-b.right}
+function render(){const p=book.pages[page];$('chapter').textContent=p.chapter;$('pageTitle').textContent=p.title;$('cnTitle').textContent=p.chineseTitle;$('sceneNumber').textContent=String(page+1).padStart(2,'0');$('artCaption').textContent=p.chineseTitle;$('art').alt=p.alt;$('art').style.left=-(page%4)*100+'%';$('art').style.top=-Math.floor(page/4)*100+'%';$('chapter1').setAttribute('aria-pressed',String(!p.news&&page<chapters[1].startPage));$('chapter2').setAttribute('aria-pressed',String(page>=chapters[1].startPage&&!p.news));$('chapter3').setAttribute('aria-pressed',String(Boolean(p.news)));$('chapter3').hidden=!book.news;renderNews(p);$('art').closest('.visual-page').classList.toggle('individual-art',Boolean(p.image));$('art').src=p.image||book.picture;$('art').style.objectPosition=p.imagePosition||'center';
+  $('lines').replaceChildren(...p.lines.map((id,i)=>{const line=book.lines[id-1],b=document.createElement('button');b.className='line';b.type='button';b.setAttribute('aria-label','播放第 '+id+' 句：'+line.text);const num=document.createElement('span');num.className='line-num';num.textContent=String(id).padStart(2,'0');b.append(num);if(line.speaker!=='Narrator'){const role=document.createElement('span');role.className='speaker';role.textContent=line.speaker;b.append(role)}const en=document.createElement('span');en.className='en';en.lang='en';en.textContent=line.text;const cn=document.createElement('span');cn.className='cn';cn.textContent=line.chinese;b.append(en,cn);b.onclick=()=>{if(selectedLineId===id&&vocabularyExpected){vocabularyOpenPicker(line,b);return}stop();offset=i;single=true;selectedLineId=id;mark();playLine()};return b}));
+  $('words').replaceChildren(...p.words.map(([en,cn])=>{const d=document.createElement('span');d.className='word';const b=document.createElement('b');b.lang='en';b.textContent=en;const s=document.createElement('span');s.textContent=cn;d.append(b,s);return d}));
+  $('dots').replaceChildren(...book.pages.map((p,i)=>{const b=document.createElement('button');b.className='dot';b.textContent=i+1;b.setAttribute('aria-label','第 '+(i+1)+' 页：'+p.chineseTitle);if(i===page)b.setAttribute('aria-current','page');b.onclick=()=>go(i);return b}));
+  $('question').textContent=p.question;$('answers').replaceChildren(...p.options.map((option,i)=>{const b=document.createElement('button');b.className='answer';b.lang='en';b.textContent=option;b.onclick=()=>{answered.set(page,i);showAnswer()};return b}));$('lines').closest('.text-page').scrollTop=0;$('lines').scrollTop=0;showAnswer();mark();progress();revealPageNumber();updateReadingNavigation();
+}
+function renderNews(p){$('art').hidden=Boolean(p.news);$('newsArtwork').hidden=!p.news;$('newsLesson').hidden=!p.news;if(!p.news)return;const card=p.newsCard;$('newsArtwork').setAttribute('aria-label',p.alt);for(const [id,key] of [['newsDate','date'],['newsHeadline','headline'],['newsNumber','number'],['newsCaption','caption'],['newsPlace','place'],['newsStep','step']])$(id).textContent=card[key];const review=book.news.selectionReview;$('newsReview').hidden=!review;if(review){for(const [id,key,label] of [['newsConnection','textbookConnection','课文联系：'],['newsTrend','futureTrend','未来视角：'],['newsBoundary','boundary','证据边界：'],['newsAction','studentAction','试着行动：']])$(id).textContent=label+review[key];}const g=p.grammar;for(const [id,key] of [['grammarTitle','title'],['grammarExample','example'],['grammarExplanation','explanation'],['grammarQuestion','question'],['grammarAnswer','answer']])$(id).textContent=g[key];$('grammarExercise').open=false;$('newsNotice').textContent=book.news.notice+' 新闻日期：'+book.news.eventDate+'；核对日期：'+book.news.checkedAt+'。';$('newsSources').replaceChildren(...book.news.sources.map(s=>{const li=document.createElement('li'),a=document.createElement('a');a.textContent=s.title;a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';li.append(a);return li}));}
+function showAnswer(){const p=book.pages[page],choice=answered.get(page);Array.from($('answers').children).forEach((el,i)=>{el.classList.toggle('chosen',i===choice&&choice===p.correctIndex);el.classList.toggle('wrong',i===choice&&choice!==p.correctIndex)});$('feedback').textContent=choice===undefined?'':choice===p.correctIndex?'✓ 读懂了！'+p.feedback:'再读一遍本页课文，然后试一试。'}
+function go(n){vocabularyClosePicker(false);selectedLineId=null;stop();page=Math.max(0,Math.min(book.pages.length-1,n));offset=0;single=false;audio.removeAttribute('src');audio.load();render();setStatus('第 '+(page+1)+' / '+book.pages.length+' 页 · 点一句听一句。')}
+async function playLine(resume=false){const ticket=++token;playing=true;if(!resume){audio.src=currentLine().audio;audio.currentTime=0}audio.playbackRate=Number($('speed').value);mark();revealLine();updatePlay();setStatus('正在朗读 · 第 '+currentLine().id+' / '+book.lines.length+' 句');try{await audio.play();if(ticket!==token)return;selectedLineId=currentLine().id;mark();revealLine()}catch(error){if(ticket!==token)return;playing=false;updatePlay();setStatus('播放未能开始，请再次点击朗读。也可用其他浏览器打开本文件。')}}
+function advance(){if(single){playing=false;audio.currentTime=0;updatePlay();setStatus(vocabularyState==='ready'?'这句读完了，再点击一次可以标记不认识的单词。':'这句读完了。点其他句子继续听。');return}offset++;if(offset>=book.pages[page].lines.length){if($('mode').value==='page'||page===book.pages.length-1){offset=0;playing=false;audio.currentTime=0;updatePlay();setStatus(page===book.pages.length-1?"读完了！用 I will… 设计自己的世界，再用 Keep… 写一条希望保留的规则。":'这一页读完了。试着回答下面的小问题。');return}page++;offset=0;selectedLineId=null;render()}playLine()}
+function waitForEcho(ms){echoWaiting=true;echoDeadline=Date.now()+ms;echoRemaining=ms;setStatus('轮到你跟读了 · 读完后会自动继续。');echoTimer=setTimeout(()=>{echoWaiting=false;echoRemaining=0;advance()},ms)}
+audio.addEventListener('ended',()=>{progress();if(!playing)return;if($('mode').value==='echo'&&!single){waitForEcho(Math.max(2200,currentLine().duration/Number($('speed').value)*1000+500))}else advance()});audio.addEventListener('timeupdate',progress);audio.addEventListener('error',()=>{if(!audio.getAttribute('src'))return;playing=false;clearEcho();updatePlay();setStatus('音频无法播放，请尝试用浏览器重新打开本文件。')});
+$('play').onclick=()=>{if(playing){token++;playing=false;audio.pause();if(echoWaiting){clearTimeout(echoTimer);echoRemaining=Math.max(0,echoDeadline-Date.now())}updatePlay();setStatus('已暂停。');return}single=false;playing=true;if(echoWaiting&&echoRemaining){waitForEcho(echoRemaining);updatePlay()}else playLine(Boolean(audio.getAttribute('src')&&audio.currentTime>0&&!audio.ended))};
+$('restart').onclick=()=>{stop();offset=0;single=false;playLine()};$('next').onclick=scrollReadingScreen;$('chapter1').onclick=()=>go(chapters[0].startPage);$('chapter2').onclick=()=>go(chapters[1].startPage);$('chapter3').onclick=()=>go(book.pages.findIndex(p=>p.news));$('speed').onchange=()=>{audio.playbackRate=Number($('speed').value)};$('translation').onchange=()=>{document.body.classList.toggle('hide-chinese',!$('translation').checked);updateReadingNavigation()};$('mode').onchange=()=>{if(echoWaiting){const wasPlaying=playing;clearEcho();if(wasPlaying)advance();else{audio.currentTime=0;updatePlay()}}};
+window.addEventListener('scroll',updateReadingNavigation,{passive:true});window.addEventListener('resize',updateReadingNavigation);window.addEventListener('resize',revealPageNumber);
+const readingResizeObserver=new ResizeObserver(updateReadingNavigation);readingResizeObserver.observe(document.body);
+document.addEventListener('keydown',e=>{if(['BUTTON','SELECT','INPUT','A'].includes(document.activeElement.tagName))return;if(e.key==='ArrowRight'){e.preventDefault();go(page+1)}else if(e.key==='ArrowLeft'){e.preventDefault();go(page-1)}else if(e.code==='Space'){e.preventDefault();$('play').click()}});window.addEventListener('pagehide',stop);$('art').src=book.picture;render();
+if(new URLSearchParams(location.search).get('story')==='news'&&book.news)go(book.pages.findIndex(p=>p.news));
+</script>
+</body>
+</html>

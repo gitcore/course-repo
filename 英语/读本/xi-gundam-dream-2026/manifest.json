@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade6-xi-gundam-dream-2026",
+  "name": "六年级科幻与梦想读本：柯西高达：有一天，重力留不住我的梦",
+  "description": "由柯西高达腾空引出孩子的飞行梦想，区分米诺夫斯基飞行系统的科幻设定与现实技术，梦中穿越云海后画下设计图，练习提问、梦想和学习计划表达。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-6",
+      "grade": 6,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "11-12",
+        "teachingGoal": "通过柯西高达的虚构飞行系统和第一人称梦境阅读，区分科幻想象、梦境与现实行动；练习 How can 提问、I dream of 表达梦想、will + 动词原形表达学习计划，并按意群朗读。"
+      },
+      "tags": [
+        "独立读本",
+        "柯西高达",
+        "科幻与梦想",
+        "飞行系统",
+        "现实与想象",
+        "学习计划",
+        "意群朗读"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 Xi Gundam: A Dream Beyond the Clouds",
+          "data": "assets/readalong/xi-gundam-dream.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}

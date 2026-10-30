@@ -12,7 +12,7 @@
 
 1. 阅读本文件、根 `AGENTS.md` 和根 [README.md](README.md)。
 2. 读取任务指定的教材 `manifest.json`，再读取 `domain.package.source.path` 指向的教材源；不要仅凭单元名称或记忆写知识点。
-3. 阅读最新标准样本的 [manifest](小学/英语/读本/六年级/hello-codex-2026/manifest.json)、[reader.md](小学/英语/读本/六年级/hello-codex-2026/reader.md) 和 [HTML](小学/英语/读本/六年级/hello-codex-2026/assets/readalong/hello-codex.html)。样本用于确定结构和交互，不允许照搬其故事或事实。
+3. 阅读最新标准样本的 [manifest](英语/读本/hello-codex-2026/manifest.json)、[reader.md](英语/读本/hello-codex-2026/reader.md) 和 [HTML](英语/读本/hello-codex-2026/assets/readalong/hello-codex.html)。样本用于确定结构和交互，不允许照搬其故事或事实。
 4. 记录工作树基线，确认目标路径未被其他任务占用，然后执行第 4 节环境预检。
 5. 按第 5—10 节制作；每完成一个阶段更新第 11 节的交接状态。
 
@@ -60,7 +60,7 @@
 
 ### 2.3 页面布局与视觉样式锁定（全部读本）
 
-以下记录 2026-10-06 核对的 18 个现有生产读本与本地共用模板中**最终生效**的共同样式。以 [教材单元读本](小学/英语/新苏教译林版/grade6-semester1-unit1/assets/readalong/Try-your-best.html) 和 [独立主题读本](小学/英语/读本/六年级/hello-codex-2026/assets/readalong/hello-codex.html) 为对照样本；每册正文、插画、章节及读后活动可以不同，不能因此改动共同的阅读舞台和控制栏。
+以下记录 2026-10-06 核对的 18 个现有生产读本与本地共用模板中**最终生效**的共同样式。以 [教材单元读本](英语/小学/新苏教译林版/grade6-semester1-unit1/assets/readalong/Try-your-best.html) 和 [独立主题读本](英语/读本/hello-codex-2026/assets/readalong/hello-codex.html) 为对照样本；每册正文、插画、章节及读后活动可以不同，不能因此改动共同的阅读舞台和控制栏。
 
 | 区域 | 固定的布局和样式 |
 |---|---|
@@ -90,7 +90,7 @@
   "slug": "school-garden-2026",
   "stem": "school-garden",
   "manifestId": "english-reader-grade6-school-garden-2026",
-  "courseDir": "小学/英语/读本/六年级/school-garden-2026",
+  "courseDir": "英语/读本/school-garden-2026",
   "workDir": ".tmp/readalong-jobs/reader-school-garden-2026",
   "knowledgeSources": ["<实际教材 manifest 的仓库相对路径>"],
   "knowledgeFocus": ["<已从教材源确认的知识点>"],
@@ -107,7 +107,7 @@
   "reasoningEffort": "high",
   "publishAuthorization": "none",
   "allowedPaths": [
-    "小学/英语/读本/六年级/school-garden-2026/",
+    "英语/读本/school-garden-2026/",
     ".tmp/readalong-jobs/reader-school-garden-2026/",
     ".scripts/readalong/school-garden.py",
     ".qwen-tts/generate_school_garden_reader.py",
@@ -121,7 +121,7 @@
 ### 3.2 生产目录
 
 ```text
-小学/英语/读本/六年级/<slug>/
+英语/读本/<slug>/
 ├── manifest.json
 ├── reader.md
 └── assets/readalong/
@@ -159,8 +159,8 @@
   "runPrefix": ".qwen-tts/.tmp/audio/school-garden-",
   "backupPrefix": ".qwen-tts/.tmp/backups/school-garden-",
   "installPaths": [
-    "小学/英语/读本/六年级/school-garden-2026/assets/readalong/audio/",
-    "小学/英语/读本/六年级/school-garden-2026/assets/readalong/audio-index.json"
+    "英语/读本/school-garden-2026/assets/readalong/audio/",
+    "英语/读本/school-garden-2026/assets/readalong/audio-index.json"
   ],
   "runtimeWrites": [
     ".qwen-tts/.cache/",
@@ -300,7 +300,7 @@ PY
 先审完英文、译文、引用、练习和知识点，再冻结整个文件：
 
 ```bash
-python3 -c 'import hashlib,pathlib,sys; print(hashlib.sha256(pathlib.Path(sys.argv[1]).read_bytes()).hexdigest())' '小学/英语/读本/六年级/<slug>/reader.md'
+python3 -c 'import hashlib,pathlib,sys; print(hashlib.sha256(pathlib.Path(sys.argv[1]).read_bytes()).hexdigest())' '英语/读本/<slug>/reader.md'
 ```
 
 记录输出到 `state.json.sourceHash`。`sourceHash` 是整个 `reader.md` 的 SHA-256，中文、说明、来源链接发生变化也会改变它。
@@ -319,7 +319,7 @@ python3 -c 'import hashlib,pathlib,sys; print(hashlib.sha256(pathlib.Path(sys.ar
 8. 最终图片转为 JPG，放入 `images/`。macOS 可用下列命令；原始大图留在施工材料中，不作为生产依赖。
 
 ```bash
-sips -s format jpeg -s formatOptions 84 '<实际生成图片路径>' --out '小学/英语/读本/六年级/<slug>/assets/readalong/images/page-01-<scene>.jpg'
+sips -s format jpeg -s formatOptions 84 '<实际生成图片路径>' --out '英语/读本/<slug>/assets/readalong/images/page-01-<scene>.jpg'
 ```
 
 成品不得依赖某台机器的 `/Users/.../.codex/generated_images` 路径。图片生成 prompt、使用的参考图和最后文件哈希应写入施工记录。
@@ -483,8 +483,8 @@ README 的 catalog 保留原标记与格式。新增、删除、移动、改名�
 - `subject`: `english`
 - `scope`: 小学英语六年级原创主题读本，填写实际知识点连接
 - `description`: 填写本册的简要内容和用途。
-- `manifest`: `小学/英语/读本/六年级/school-garden-2026/manifest.json`
-- `source`: `小学/英语/读本/六年级/school-garden-2026/reader.md`
+- `manifest`: `英语/读本/school-garden-2026/manifest.json`
+- `source`: `英语/读本/school-garden-2026/reader.md`
 ```
 
 不要只更新显示名却漏改活动 data、构建输出路径或其他引用。已有公开文件名如需改动，应按用户明确要求处理所有调用方，并核验实际链接。
@@ -573,7 +573,7 @@ python3 -m unittest discover -s .tests -p 'test_*.py' -v
   "stage": "preflight",
   "status": "in_progress",
   "repoHeadAtStart": null,
-  "sourcePath": "小学/英语/读本/六年级/school-garden-2026/reader.md",
+  "sourcePath": "英语/读本/school-garden-2026/reader.md",
   "sourceHash": null,
   "toolBundleHash": null,
   "runDir": null,

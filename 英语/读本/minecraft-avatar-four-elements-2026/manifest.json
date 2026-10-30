@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade6-minecraft-avatar-four-elements-2026",
+  "name": "六年级游戏与动画读本：Minecraft：四种力量，一个难题",
+  "description": "从 Minecraft 的 Avatar Legends 附加包走进原版动画《降世神通：最后的气宗》，认识安昂、四种御术和伙伴，理解学习、团队协作与运用力量保护他人的责任。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-6",
+      "grade": 6,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "11-12",
+        "teachingGoal": "通过游戏与动画主题，用六年级英语介绍人物和能力，理解安昂与伙伴的成长与团队分工，迁移 keep trying、一般现在时和意群朗读。"
+      },
+      "tags": [
+        "独立读本",
+        "Minecraft",
+        "降世神通",
+        "Avatar Legends",
+        "动画导读",
+        "团队合作",
+        "责任与成长",
+        "一般现在时",
+        "意群朗读"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 Four Powers, One Problem",
+          "data": "assets/readalong/minecraft-avatar-four-elements.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}

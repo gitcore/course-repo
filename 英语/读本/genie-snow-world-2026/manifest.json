@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade6-genie-snow-world-2026",
+  "name": "六年级科技读本：我说“下雪”，眼前的世界就变了？",
+  "description": "从文字指令让虚拟晴天变成雪景的想象体验出发，介绍交互式世界模型的探索与声音能力、场景连贯性局限，再设计自己的世界，练习can能力说明、will计划与意群朗读。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-6",
+      "grade": 6,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "11-12",
+        "teachingGoal": "认识用文字在运行中改变虚拟天气、按键探索与生成环境声音的世界模型能力及场景连贯性局限；用 can 说明能力、will 说出设计计划，练习意群朗读；区分官方能力与原创雪景想象。"
+      },
+      "tags": [
+        "独立读本",
+        "Genie 4",
+        "世界模型",
+        "虚拟世界",
+        "文字指令",
+        "天气变化",
+        "人工智能素养",
+        "设计计划",
+        "意群朗读"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 I Type “Snow,” and the World Changes?",
+          "data": "assets/readalong/genie-snow-world.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}

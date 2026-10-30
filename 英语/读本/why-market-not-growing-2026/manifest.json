@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade6-why-market-not-growing-2026",
+  "name": "六年级财经评论读本：为什么这个市场没有增长",
+  "description": "从虚构市场下跌追问机构失责，揭示工具优势与追涨杀跌的反差，呼吁专业管理和落实为行动的投资者保护。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-6",
+      "grade": 6,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "11-12",
+        "teachingGoal": "阅读虚构市场故事，用过去时复述情节，理解工具比较与责任主张，并用should、must表达专业管理与保护要求。"
+      },
+      "tags": [
+        "独立读本",
+        "六年级",
+        "财经评论",
+        "市场寓言",
+        "股东权益",
+        "投资者保护",
+        "专业责任"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 Why Isn’t This Market Growing?",
+          "data": "assets/readalong/why-market-not-growing.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}

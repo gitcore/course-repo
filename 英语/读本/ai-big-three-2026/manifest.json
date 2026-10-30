@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade6-ai-big-three-2026",
+  "name": "六年级科技读本：认识 AI 御三家",
+  "description": "原创校园科技展故事：认识 Anthropic、OpenAI 和 Google 及 Claude、ChatGPT、Codex、Gemini，区分公司、助手与模型，练习追问和核对回答，迁移一般过去时与 will 计划表达。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-6",
+      "grade": 6,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "11-12",
+        "teachingGoal": "读懂三家 AI 公司的基础介绍，配对公司与产品名称；在老师演示下提出清楚的问题、继续追问并核对回答，用过去时复述观察，用 will 表达学习计划。"
+      },
+      "tags": [
+        "独立读本",
+        "Anthropic",
+        "OpenAI",
+        "Google",
+        "人工智能素养",
+        "公司与产品",
+        "提问与核对"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 Meet the AI Big Three",
+          "data": "assets/readalong/ai-big-three.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}

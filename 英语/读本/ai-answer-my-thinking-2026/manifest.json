@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade6-ai-answer-my-thinking-2026",
+  "name": "六年级学习方法读本：AI 给了答案，可我真的会了吗？",
+  "description": "Ben 得到 AI 的木条拼图答案，却不能解释或解决变式题；他改为索取提示，亲手拼出共边正方形的规律，再独立解题与检查，学习把帮助转化为自己的理解。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-6",
+      "grade": 6,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "11-12",
+        "teachingGoal": "通过共边正方形木条谜题，用六年级英语区分拿到答案与理解方法，练习要提示、自己尝试、解释和核对，迁移一般过去时、因果表达及意群朗读。"
+      },
+      "tags": [
+        "独立读本",
+        "学习方法",
+        "AI辅助学习",
+        "独立思考",
+        "木条拼图",
+        "解释与验证",
+        "一般过去时",
+        "科技与生活"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 An Answer Is Not Enough",
+          "data": "assets/readalong/ai-answer-my-thinking.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}

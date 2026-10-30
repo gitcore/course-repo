@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade4-ai-big-three-2026",
+  "name": "四年级科技读本：认识 AI 御三家",
+  "description": "原创短句科技故事：跟随老师认识 Anthropic、OpenAI 和 Google 及 Claude、ChatGPT、Gemini，用 can、Look at 和 Let's 练习说能力、看图与核对回答。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-4",
+      "grade": 4,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "9-10",
+        "teachingGoal": "读懂短句，配对三家公司与 AI 小助手名称；在老师演示下观察、提问和核对，练习 can 表达能力、Look at 指图及 Let's 提建议。"
+      },
+      "tags": [
+        "独立读本",
+        "四年级短句",
+        "Anthropic",
+        "OpenAI",
+        "Google",
+        "人工智能启蒙",
+        "can",
+        "看图与核对"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 Meet the AI Big Three",
+          "data": "assets/readalong/ai-big-three.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade6-dragons-of-westeros-2026",
+  "name": "六年级幻想文学读本：维斯特洛的龙①：瓦格哈尔与科拉克休",
+  "description": "以《龙之家族》前两季为边界，介绍瓦格哈尔的征服时代背景、风暴与鸦栖堡战例，以及科拉克休的血虫特征、石阶列岛战历与龙焰受到岩洞限制的原因；四页绘本连接过去时、现在时与意群朗读。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-6",
+      "grade": 6,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "11-12",
+        "teachingGoal": "用四页英文读懂瓦格哈尔与科拉克休的历史、已呈现的战绩和力量局限；迁移一般过去时回顾背景，以现在时理解特征及故事场景，按意群朗读，并根据正文判断岩洞如何限制龙焰。扩展结构提供中文辅助，不要求背诵家族谱系或战力排名。"
+      },
+      "tags": [
+        "独立读本",
+        "幻想文学",
+        "龙之家族",
+        "维斯特洛的龙第一集",
+        "瓦格哈尔",
+        "科拉克休",
+        "历史与战例",
+        "龙焰的局限",
+        "一般过去时",
+        "叙事现在时",
+        "意群朗读"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 Dragons of Westeros: Vhagar and Caraxes",
+          "data": "assets/readalong/dragons-of-westeros.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}

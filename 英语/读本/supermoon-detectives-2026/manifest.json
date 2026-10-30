@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "2.0",
+  "id": "english-reader-grade6-supermoon-detectives-2026",
+  "name": "六年级天文读本：追月小队",
+  "description": "Mei 和 Bo 核对超级月亮预告并计划观月，认识距离变化、古老熔岩形成的月海与低空月亮错觉，学习用同一相机和变焦设置比较照片。",
+  "subject": "english",
+  "publisher": {
+    "name": "Learn with daddy's love"
+  },
+  "domain": {
+    "key": "english",
+    "planning": {
+      "language": "en",
+      "languageLevel": "primary-grade-6",
+      "grade": 6,
+      "audience": {
+        "stage": "primary",
+        "ageRange": "11-12",
+        "teachingGoal": "用六年级英语讲述观月计划，区分月球距离变化和视觉错觉，说明月海的岩石性质，练习查日期、比较观察条件，并迁移过去时、will计划表达和意群朗读。"
+      },
+      "tags": [
+        "独立读本",
+        "天文科普",
+        "超级月亮",
+        "月海",
+        "月亮错觉",
+        "观测计划",
+        "一般过去时",
+        "will计划表达"
+      ]
+    },
+    "package": {
+      "source": {
+        "type": "reader-markdown",
+        "path": "reader.md"
+      },
+      "activities": [
+        {
+          "type": "readalong",
+          "name": "阅读 Chasing the Supermoon",
+          "data": "assets/readalong/supermoon-detectives.html",
+          "enabled": true
+        }
+      ]
+    }
+  }
+}
